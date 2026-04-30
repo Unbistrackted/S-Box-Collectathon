@@ -524,7 +524,58 @@
       "__version": 2,
       "__Prefab": "prefabs/coin.prefab",
       "__PrefabInstancePatch": {
-        "AddedObjects": [],
+        "AddedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "7775b886-ce27-4487-9b5a-b027c475be1a"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "86bda887-1f70-4f65-a7c6-7ca328df2d4a"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "5fde3c20-20c4-422e-b02e-e539a0745c68"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.Rigidbody",
+              "__guid": "7775b886-ce27-4487-9b5a-b027c475be1a",
+              "__enabled": true,
+              "Flags": 0,
+              "AngularDamping": 0,
+              "EnableImpactDamage": true,
+              "EnhancedCcd": false,
+              "Gravity": true,
+              "GravityScale": 1,
+              "ImpactDamage": 0,
+              "LinearDamping": 0,
+              "Locking": {
+                "X": false,
+                "Y": false,
+                "Z": false,
+                "Pitch": false,
+                "Yaw": false,
+                "Roll": false
+              },
+              "MassCenterOverride": "0,0,0",
+              "MassOverride": 0,
+              "MinImpactDamageSpeed": 500,
+              "MotionEnabled": false,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OverrideMassCenter": false,
+              "RigidbodyFlags": 0,
+              "StartAsleep": false
+            }
+          }
+        ],
         "RemovedObjects": [],
         "PropertyOverrides": [
           {
